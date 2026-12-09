@@ -1,4 +1,4 @@
-# Expand your team with Copilot
+## Expand your team with Copilot
 
 <img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
 
